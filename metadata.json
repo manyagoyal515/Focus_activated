@@ -1,0 +1,6 @@
+{
+  "name": "Focus Activated",
+  "description": "An AI-powered productivity companion designed to mitigate procrastination and optimize time estimation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
