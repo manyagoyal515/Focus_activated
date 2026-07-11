@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/e92aa0cb-75a9-44fa-a943-4fe4fe980f73
+View your app in AI Studio: (https://focus-activated-219024476453.asia-southeast1.run.app)
 
 ## Run Locally
 
